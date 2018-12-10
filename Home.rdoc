@@ -1,7 +1,7 @@
 
 
 
-                                   * STREAMING THE LIVE DATA FROM TWITTER TO FLUME*
+                                   * STREAMING THE LIVE DATA FROM TWITTER TO HDFS USING FLUME*
    STEPS:
 
 * Creating the Twitter Account
